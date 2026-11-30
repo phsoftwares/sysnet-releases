@@ -10,7 +10,7 @@ Baixe a versão estável de cada componente. [Histórico de versões](https://gi
 | Componente | Versão atual | Download |
 | --- | --- | --- |
 | Instalador | 12.1 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-installer-v12.1/SysNet-Instalador-v12.1.exe) |
-| Gerencial | 2026.5.38 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.38/Sys_Net_Gerencial.zip) |
+| Gerencial | 2026.5.39 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.39/Sys_Net_Gerencial.zip) |
 | PDV | 2026.5.38 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/pdv-v2026.5.38/Sys_Net_NFCe.zip) |
 | Servidor de integrações | 2026.5.38 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/server-v2026.5.38/Sys_Net_Server.zip) |
 | Migrador Firebird → PostgreSQL | 12.1.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/xfarma-migrador-v12.1.0/XFarmaMigradorPostgres-12.1.0.zip) |
@@ -26,7 +26,7 @@ O Gerencial consulta `channels/apps.json`. Publique primeiro uma Release com a t
 
 | Componente | Tag | Asset |
 | --- | --- | --- |
-| Gerencial | `gerencial-v<VERSAO>` | `Sys_Net_Gerencial.zip` |
+| Gerencial | 2026.5.39 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.39/Sys_Net_Gerencial.zip) |
 | PDV | `pdv-v<VERSAO>` | `Sys_Net_NFCe.zip` |
 | Server | `server-v<VERSAO>` | `Sys_Net_Server.zip` |
 

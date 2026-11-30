@@ -26,7 +26,7 @@ O Gerencial consulta `channels/apps.json`. Publique primeiro uma Release com a t
 
 | Componente | Tag | Asset |
 | --- | --- | --- |
-| Gerencial | 2026.5.39 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.39/Sys_Net_Gerencial.zip) |
+| Gerencial | `gerencial-v<VERSAO>` | `Sys_Net_Gerencial.zip` |
 | PDV | `pdv-v<VERSAO>` | `Sys_Net_NFCe.zip` |
 | Server | `server-v<VERSAO>` | `Sys_Net_Server.zip` |
 

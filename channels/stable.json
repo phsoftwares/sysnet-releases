@@ -1,23 +1,23 @@
 {
     "schema_version":  1,
     "channel":  "stable",
-    "sequence":  1796003353,
-    "published_at":  "2026-11-30T01:49:13Z",
-    "expires_at":  "2026-12-30T01:49:13Z",
+    "sequence":  1796009147,
+    "published_at":  "2026-11-30T03:25:47Z",
+    "expires_at":  "2026-12-30T03:25:47Z",
     "components":  {
                        "sysnet-backend":  {
                                               "component":  "sysnet-backend",
-                                              "version":  "2026.5.36",
-                                              "tag":  "sysnet-backend-v2026.5.36",
-                                              "url":  "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.36/sysnet-backend-windows-amd64.zip",
-                                              "size":  15304494,
-                                              "sha256":  "c0a33cb3f7bf67a5da54f058a320232cbcf88aef052c7c501e335c52868812ad",
+                                              "version":  "2026.5.37",
+                                              "tag":  "sysnet-backend-v2026.5.37",
+                                              "url":  "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.37/sysnet-backend-windows-amd64.zip",
+                                              "size":  15303749,
+                                              "sha256":  "a34fb5a79aee7abe192660ae8af8312aa721daae6e9b1234c9f8659632761de2",
                                               "os":  "windows",
                                               "arch":  "amd64",
                                               "executable":  "sysnet-backend.exe",
-                                              "unpacked_size":  51551232,
+                                              "unpacked_size":  51548672,
                                               "rollback_safe":  false,
-                                              "notes":  "SYSNET 2026.5.36"
+                                              "notes":  "Token de acesso por 72 horas e renovacao por 5 dias no Gerencial e no PDV."
                                           },
                        "sysnet-sync-agent":  {
                                                  "component":  "sysnet-sync-agent",

@@ -17,7 +17,7 @@ Baixe a versão estável de cada componente. [Histórico de versões](https://gi
 | Backend | 2026.5.38 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.38/sysnet-backend-windows-amd64.zip) |
 | Sync Agent | 2026.5.38 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-agent-v2026.5.38/sysnet-sync-agent-windows-amd64.zip) |
 | Sync Backend | 2026.5.38 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-backend-v2026.5.38/sysnet-sync-backend-windows-amd64.zip) |
-| Updater | 12.0.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.0.0/sysnet-updater-windows-amd64.zip) / [Helper](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.0.0/sysnet-updater-helper.exe) / [Pacote de atendimento](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.0.0/SysNet-Updater-12.0.0-Atendimento.zip) |
+| Updater | 12.0.1 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.0.1/sysnet-updater-windows-amd64.zip) / [Helper](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.0.1/sysnet-updater-helper.exe) / [Pacote de atendimento](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.0.1/SysNet-Updater-12.0.1-Atendimento.zip) |
 <!-- downloads:fim -->
 
 ## Gerencial, PDV e Server

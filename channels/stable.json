@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796337502,
-  "published_at": "2026-12-03T22:38:22Z",
-  "expires_at": "2027-01-02T22:38:22Z",
+  "sequence": 1796351615,
+  "published_at": "2026-12-04T02:33:35Z",
+  "expires_at": "2027-01-03T02:33:35Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.53",
-      "tag": "sysnet-backend-v2026.5.53",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.53/sysnet-backend-windows-amd64.zip",
-      "size": 15414915,
-      "sha256": "47e6133f3b17a78d711e7bcddbe7da7ece1aa9c5bbe32e5178df004e3c1180cd",
+      "version": "2026.5.54",
+      "tag": "sysnet-backend-v2026.5.54",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.54/sysnet-backend-windows-amd64.zip",
+      "size": 15415176,
+      "sha256": "cb7a48e8efe542374625e9901fb544f6089139c23ae883b956e756cd90e48aae",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
       "unpacked_size": 51689984,
       "rollback_safe": false,
-      "notes": "SYSNET 2026.5.53"
+      "notes": "SYSNET 2026.5.54"
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

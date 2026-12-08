@@ -10,9 +10,9 @@ Baixe a versão estável de cada componente. [Histórico de versões](https://gi
 | Componente | Versão atual | Download |
 | --- | --- | --- |
 | Instalador | 11.25.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-installer-v11.25.0/SysNet-Instalador-v11.25.0.exe) |
-| Gerencial | 2026.5.63 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.63/Sys_Net_Gerencial.zip) |
-| PDV | 2026.5.63 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/pdv-v2026.5.63/Sys_Net_NFCe.zip) |
-| Servidor de integrações | 2026.5.63 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/server-v2026.5.63/Sys_Net_Server.zip) |
+| Gerencial | 2026.5.64 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.64/Sys_Net_Gerencial.zip) |
+| PDV | 2026.5.64 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/pdv-v2026.5.64/Sys_Net_NFCe.zip) |
+| Servidor de integrações | 2026.5.64 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/server-v2026.5.64/Sys_Net_Server.zip) |
 | Migrador Firebird → PostgreSQL | 12.9.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/xfarma-migrador-v12.9.0/XFarmaMigradorPostgres-12.9.0.zip) |
 | Backend | 2026.5.64 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.64/sysnet-backend-windows-amd64.zip) |
 | Sync Agent | 2026.5.61 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-agent-v2026.5.61/sysnet-sync-agent-windows-amd64.zip) |

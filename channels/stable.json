@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796756622,
-  "published_at": "2026-12-08T19:03:42Z",
-  "expires_at": "2027-01-07T19:03:42Z",
+  "sequence": 1796762615,
+  "published_at": "2026-12-08T20:43:35Z",
+  "expires_at": "2027-01-07T20:43:35Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.65",
-      "tag": "sysnet-backend-v2026.5.65",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.65/sysnet-backend-windows-amd64.zip",
-      "size": 25840011,
-      "sha256": "e2274b20730322af58722e0f9e17574acfa93df78c1c1c643292ca125a9f95e3",
+      "version": "2026.5.66",
+      "tag": "sysnet-backend-v2026.5.66",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.66/sysnet-backend-windows-amd64.zip",
+      "size": 15566663,
+      "sha256": "b3ad83db77b393a198d5af42b89774fab3d3d30b93b0d43970b2c521d4867e60",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 65270272,
+      "unpacked_size": 52411392,
       "rollback_safe": false,
-      "notes": "Filtro por Portaria no SNGPC e correcoes nas receitas e na importacao de NF-e"
+      "notes": "Permite corrigir os dados da receita SNGPC de periodos transmitidos, preservando o envio original."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

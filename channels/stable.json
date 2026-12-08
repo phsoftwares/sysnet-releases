@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796696890,
-  "published_at": "2026-12-08T02:28:10Z",
-  "expires_at": "2027-01-07T02:28:10Z",
+  "sequence": 1796741034,
+  "published_at": "2026-12-08T14:43:54Z",
+  "expires_at": "2027-01-07T14:43:54Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.62",
-      "tag": "sysnet-backend-v2026.5.62",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.62/sysnet-backend-windows-amd64.zip",
-      "size": 15547543,
-      "sha256": "14753f371f0d4429b40249a0fb8ad3f37e64fc6e08e28e642f68dec854ff36b1",
+      "version": "2026.5.63",
+      "tag": "sysnet-backend-v2026.5.63",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.63/sysnet-backend-windows-amd64.zip",
+      "size": 15552114,
+      "sha256": "8ccc0a7d6d8b26524d0db6aecceddbaf827f22d8fd5302258fa387eb970eecb3",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52352512,
+      "unpacked_size": 52348416,
       "rollback_safe": false,
-      "notes": "Corrige envio e consulta de retornos do SNGPC"
+      "notes": "Corrige lucro do aplicativo, entradas SNGPC e compras inteligentes"
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

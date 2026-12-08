@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796751660,
-  "published_at": "2026-12-08T17:41:00Z",
-  "expires_at": "2027-01-07T17:41:00Z",
+  "sequence": 1796756622,
+  "published_at": "2026-12-08T19:03:42Z",
+  "expires_at": "2027-01-07T19:03:42Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.64",
-      "tag": "sysnet-backend-v2026.5.64",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.64/sysnet-backend-windows-amd64.zip",
-      "size": 15560448,
-      "sha256": "267529dab0a35622d60a9fbc1e0ebf5d415fc22b4b0341f0e6e06d0cfd7f7d2c",
+      "version": "2026.5.65",
+      "tag": "sysnet-backend-v2026.5.65",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.65/sysnet-backend-windows-amd64.zip",
+      "size": 25840011,
+      "sha256": "e2274b20730322af58722e0f9e17574acfa93df78c1c1c643292ca125a9f95e3",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52375552,
+      "unpacked_size": 65270272,
       "rollback_safe": false,
-      "notes": "Corrige receitas do SNGPC e inclui ajustes no crediario e no caixa cego"
+      "notes": "Filtro por Portaria no SNGPC e correcoes nas receitas e na importacao de NF-e"
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

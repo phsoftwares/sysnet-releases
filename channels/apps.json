@@ -3,19 +3,19 @@
   "channel": "apps",
   "components": {
     "gerencial": {
-      "version": "2026.5.62",
-      "tag": "gerencial-v2026.5.62",
-      "sha256": "ecdfa931ad5f56f7d7da6a1adcf4126ddf590da31687a4278df9daf5b68c1110"
+      "version": "2026.5.63",
+      "tag": "gerencial-v2026.5.63",
+      "sha256": "71f516edee5538a3de6843479d51d47c72595c711874555c29c7c0728e7534e8"
     },
     "pdv": {
-      "version": "2026.5.62",
-      "tag": "pdv-v2026.5.62",
-      "sha256": "dd0aaa3ca0186b5be8aa3693d6baabaa703f4c24a57dbe54d53384d16083e3ca"
+      "version": "2026.5.63",
+      "tag": "pdv-v2026.5.63",
+      "sha256": "afc7192b22ed1370717c16a76f99b9db4bdc418cbf70244649a3731b69f874ce"
     },
     "server": {
-      "version": "2026.5.61",
-      "tag": "server-v2026.5.61",
-      "sha256": "c89c4fffd5f1fa5aa6eb0619e92155c64925d9054319cb66070a0800ed4c9981"
+      "version": "2026.5.63",
+      "tag": "server-v2026.5.63",
+      "sha256": "27a6a70075cb9310a6070dca0c9aaba88e0e7b0a235e313ec6c6c6dd34588c32"
     }
   }
 }

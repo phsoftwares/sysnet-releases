@@ -1,21 +1,21 @@
 {
-    "schema_version":  1,
-    "channel":  "apps",
-    "components":  {
-                       "gerencial":  {
-                                         "version":  "2026.5.61",
-                                         "tag":  "gerencial-v2026.5.61",
-                                         "sha256":  "49910736aec8a4426d798ac3ac00457d38d92191fa5c3474d68e22efb03eee6f"
-                                     },
-                       "pdv":  {
-                                   "version":  "2026.5.61",
-                                   "tag":  "pdv-v2026.5.61",
-                                   "sha256":  "d07fe153a517c179cb986a148eb48b1616c01a0d4bea137860fd69e0674e737d"
-                               },
-                       "server":  {
-                                      "version":  "2026.5.61",
-                                      "tag":  "server-v2026.5.61",
-                                      "sha256":  "c89c4fffd5f1fa5aa6eb0619e92155c64925d9054319cb66070a0800ed4c9981"
-                                  }
-                   }
+  "schema_version": 1,
+  "channel": "apps",
+  "components": {
+    "gerencial": {
+      "version": "2026.5.62",
+      "tag": "gerencial-v2026.5.62",
+      "sha256": "ecdfa931ad5f56f7d7da6a1adcf4126ddf590da31687a4278df9daf5b68c1110"
+    },
+    "pdv": {
+      "version": "2026.5.62",
+      "tag": "pdv-v2026.5.62",
+      "sha256": "dd0aaa3ca0186b5be8aa3693d6baabaa703f4c24a57dbe54d53384d16083e3ca"
+    },
+    "server": {
+      "version": "2026.5.61",
+      "tag": "server-v2026.5.61",
+      "sha256": "c89c4fffd5f1fa5aa6eb0619e92155c64925d9054319cb66070a0800ed4c9981"
+    }
+  }
 }

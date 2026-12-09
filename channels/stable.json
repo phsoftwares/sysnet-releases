@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796762615,
-  "published_at": "2026-12-08T20:43:35Z",
-  "expires_at": "2027-01-07T20:43:35Z",
+  "sequence": 1796819967,
+  "published_at": "2026-12-09T12:39:27Z",
+  "expires_at": "2027-01-08T12:39:27Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.66",
-      "tag": "sysnet-backend-v2026.5.66",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.66/sysnet-backend-windows-amd64.zip",
-      "size": 15566663,
-      "sha256": "b3ad83db77b393a198d5af42b89774fab3d3d30b93b0d43970b2c521d4867e60",
+      "version": "2026.5.67",
+      "tag": "sysnet-backend-v2026.5.67",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.67/sysnet-backend-windows-amd64.zip",
+      "size": 15572802,
+      "sha256": "c70ebafc3f4688d3f13713c8a6d9cf0a087b6781985a2babac7f5531f867a584",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52411392,
+      "unpacked_size": 52445696,
       "rollback_safe": false,
-      "notes": "Permite corrigir os dados da receita SNGPC de periodos transmitidos, preservando o envio original."
+      "notes": "Contas a Receber: baixa de titulos selecionados com saldo zero. Nota de entrada manual: respeita a fracao informada."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796819967,
-  "published_at": "2026-12-09T12:39:27Z",
-  "expires_at": "2027-01-08T12:39:27Z",
+  "sequence": 1796821940,
+  "published_at": "2026-12-09T13:12:20Z",
+  "expires_at": "2027-01-08T13:12:20Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.67",
-      "tag": "sysnet-backend-v2026.5.67",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.67/sysnet-backend-windows-amd64.zip",
-      "size": 15572802,
-      "sha256": "c70ebafc3f4688d3f13713c8a6d9cf0a087b6781985a2babac7f5531f867a584",
+      "version": "2026.5.68",
+      "tag": "sysnet-backend-v2026.5.68",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.68/sysnet-backend-windows-amd64.zip",
+      "size": 15572102,
+      "sha256": "e6b929a6f113ab7b800a6610bba6792f9acc7a75a96acca5e1ad58e39971510e",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
       "unpacked_size": 52445696,
       "rollback_safe": false,
-      "notes": "Contas a Receber: baixa de titulos selecionados com saldo zero. Nota de entrada manual: respeita a fracao informada."
+      "notes": "Pre-venda: inclui o laboratorio do produto no espelho A4."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

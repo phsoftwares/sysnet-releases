@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796878057,
-  "published_at": "2026-12-10T04:47:37Z",
-  "expires_at": "2027-01-09T04:47:37Z",
+  "sequence": 1796922037,
+  "published_at": "2026-12-10T17:00:37Z",
+  "expires_at": "2027-01-09T17:00:37Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.71",
-      "tag": "sysnet-backend-v2026.5.71",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.71/sysnet-backend-windows-amd64.zip",
-      "size": 15578085,
-      "sha256": "aba870916fb8e59b95da6246c1541029a57d201acb1347af8eb40e86a836b8ed",
+      "version": "2026.5.72",
+      "tag": "sysnet-backend-v2026.5.72",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.72/sysnet-backend-windows-amd64.zip",
+      "size": 15576447,
+      "sha256": "8eafab9b5861e72eac7c0f4c28e71c9c063a10a6261acac765ba0f2bd98b860f",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52428288,
+      "unpacked_size": 52427264,
       "rollback_safe": false,
-      "notes": "SYSNET 2026.5.71"
+      "notes": "Conferencia de caixa: desconta as saidas manuais do caixa movimentado."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

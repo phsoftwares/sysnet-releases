@@ -3,9 +3,9 @@
   "channel": "apps",
   "components": {
     "gerencial": {
-      "version": "2026.5.73",
-      "tag": "gerencial-v2026.5.73",
-      "sha256": "393d0e662e21ec187585b6962f6c9c6104e31f2341919b66577b39989f567ee6"
+      "version": "2026.5.74",
+      "tag": "gerencial-v2026.5.74",
+      "sha256": "1446c2b262d6e347c3d439a2c21e716951fffadc2c0e195b16e84a22bb486687"
     },
     "pdv": {
       "version": "2026.5.71",
@@ -13,9 +13,9 @@
       "sha256": "abfdd4fba24a9b097e976ab2dd0cf18c9c39c8988af5c7c4df5de6824271d4f2"
     },
     "server": {
-      "version": "2026.5.71",
-      "tag": "server-v2026.5.71",
-      "sha256": "4f631cd2ab0d3f1570b8a2fba4af295369ff8fc4eeef8a5789d10667c21c4957"
+      "version": "2026.5.74",
+      "tag": "server-v2026.5.74",
+      "sha256": "174d9b7c0dfcd0308cf9b5ae4e422875cb7a763a6e195eb429af78694750a604"
     }
   }
 }

@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796922037,
-  "published_at": "2026-12-10T17:00:37Z",
-  "expires_at": "2027-01-09T17:00:37Z",
+  "sequence": 1796924770,
+  "published_at": "2026-12-10T17:46:10Z",
+  "expires_at": "2027-01-09T17:46:10Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.72",
-      "tag": "sysnet-backend-v2026.5.72",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.72/sysnet-backend-windows-amd64.zip",
-      "size": 15576447,
-      "sha256": "8eafab9b5861e72eac7c0f4c28e71c9c063a10a6261acac765ba0f2bd98b860f",
+      "version": "2026.5.73",
+      "tag": "sysnet-backend-v2026.5.73",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.73/sysnet-backend-windows-amd64.zip",
+      "size": 15577633,
+      "sha256": "88f0bb19431ec544f5e32189fc3465a7c8323f2178fa810a049dc9b8baa51010",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52427264,
+      "unpacked_size": 52428288,
       "rollback_safe": false,
-      "notes": "Conferencia de caixa: desconta as saidas manuais do caixa movimentado."
+      "notes": "Preserva a precificacao informada no pre-cadastro ao confirmar a entrada da NF-e."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

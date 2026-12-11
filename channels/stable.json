@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797022589,
-  "published_at": "2026-12-11T20:56:29Z",
-  "expires_at": "2027-01-10T20:56:29Z",
+  "sequence": 1797025214,
+  "published_at": "2026-12-11T21:40:14Z",
+  "expires_at": "2027-01-10T21:40:14Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.80",
-      "tag": "sysnet-backend-v2026.5.80",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.80/sysnet-backend-windows-amd64.zip",
-      "size": 15601688,
-      "sha256": "d5936bc401ff7f597fc1fc092dc7732edb9a7d00833404c28cb7e8e12057b8b5",
+      "version": "2026.5.81",
+      "tag": "sysnet-backend-v2026.5.81",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.81/sysnet-backend-windows-amd64.zip",
+      "size": 15602774,
+      "sha256": "144bdb34d2c40b4122da4a8799c4726538b4cfa3854afd1e029f7888d0448c07",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52484608,
+      "unpacked_size": 52487168,
       "rollback_safe": false,
-      "notes": "Corrige o resumo de vendas de produtos, o CSOSN vazio e os retornos do SNGPC."
+      "notes": "Corrige a confirmacao de NF-e com item gratuito ou desconto integral, preservando os precos cadastrados."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

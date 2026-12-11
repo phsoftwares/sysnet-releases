@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796954738,
-  "published_at": "2026-12-11T02:05:38Z",
-  "expires_at": "2027-01-10T02:05:38Z",
+  "sequence": 1796957364,
+  "published_at": "2026-12-11T02:49:24Z",
+  "expires_at": "2027-01-10T02:49:24Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.76",
-      "tag": "sysnet-backend-v2026.5.76",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.76/sysnet-backend-windows-amd64.zip",
-      "size": 25916523,
-      "sha256": "9ec4da96f2e32f35594c0e70cbe5cdd73b18dd77be3e51332a79d0483092ccc5",
+      "version": "2026.5.77",
+      "tag": "sysnet-backend-v2026.5.77",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.77/sysnet-backend-windows-amd64.zip",
+      "size": 15593410,
+      "sha256": "0abb586d41f12fd6fef676492f1081bde785ad9060aaa483342ba93d56d2e936",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 65431040,
+      "unpacked_size": 52462592,
       "rollback_safe": false,
-      "notes": "Corrige os totais fiscais da devolucao de NF-e e a recuperacao de cadastros no Sync."
+      "notes": "Permite reconciliar marcas com divergencia apenas na data de cadastro, preservando a revisao oficial."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

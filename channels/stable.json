@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796957364,
-  "published_at": "2026-12-11T02:49:24Z",
-  "expires_at": "2027-01-10T02:49:24Z",
+  "sequence": 1796997918,
+  "published_at": "2026-12-11T14:05:18Z",
+  "expires_at": "2027-01-10T14:05:18Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
@@ -49,17 +49,17 @@
     },
     "sysnet-updater": {
       "component": "sysnet-updater",
-      "version": "12.10.0",
-      "tag": "sysnet-updater-v12.10.0",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.10.0/sysnet-updater-windows-amd64.zip",
-      "size": 3303919,
-      "sha256": "bcee8945cd52118f75ae0d55be3a01c834656a67c36543c32ac7ed0510025ec1",
+      "version": "12.11.0",
+      "tag": "sysnet-updater-v12.11.0",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.11.0/sysnet-updater-windows-amd64.zip",
+      "size": 3303892,
+      "sha256": "d4a3d92a760f45a73d0be769d2ea2e925750207c5d04b78a93cd3d89588f3a14",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-updater.exe",
       "unpacked_size": 7864832,
       "rollback_safe": false,
-      "notes": "SYSNET 12.10.0"
+      "notes": "Atualiza o SYSNET Updater e o pacote de atendimento."
     }
   }
 }

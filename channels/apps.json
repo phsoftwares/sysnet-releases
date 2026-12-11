@@ -13,9 +13,9 @@
       "sha256": "a152eb01eb0cb543417f1717e40167deefae4d2718607dae7313edfab46c4857"
     },
     "server": {
-      "version": "2026.5.78",
-      "tag": "server-v2026.5.78",
-      "sha256": "63911587663e3fbf769c7582851fda783c48741b2c9d097ca89dbfcd0a0e2159"
+      "version": "2026.5.79",
+      "tag": "server-v2026.5.79",
+      "sha256": "dd3dfa2c461b1f506d4e796f209f7e1aba46fbc9df2c92c4f7b2e2e3b54cc6d6"
     }
   }
 }

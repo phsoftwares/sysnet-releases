@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1796953734,
-  "published_at": "2026-12-11T01:48:54Z",
-  "expires_at": "2027-01-10T01:48:54Z",
+  "sequence": 1796954738,
+  "published_at": "2026-12-11T02:05:38Z",
+  "expires_at": "2027-01-10T02:05:38Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
@@ -35,17 +35,17 @@
     },
     "sysnet-sync-backend": {
       "component": "sysnet-sync-backend",
-      "version": "2026.5.76",
-      "tag": "sysnet-sync-backend-v2026.5.76",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-backend-v2026.5.76/sysnet-sync-backend-windows-amd64.zip",
-      "size": 8121111,
-      "sha256": "ed29b9d04dba17cedbb3bc3534a50ebffd4309fcd7f5d3239593e928bc1594eb",
+      "version": "2026.5.77",
+      "tag": "sysnet-sync-backend-v2026.5.77",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-backend-v2026.5.77/sysnet-sync-backend-windows-amd64.zip",
+      "size": 8119385,
+      "sha256": "f44bc5a69ae7db100bf1a9dca8ddee751dc7df2e33382f2b10032d1ad0a7c094",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-sync-backend.exe",
-      "unpacked_size": 16477184,
+      "unpacked_size": 16476672,
       "rollback_safe": false,
-      "notes": "Adiciona recuperacao de cadastro pela matriz e melhora a drenagem de entregas pendentes."
+      "notes": "Ativa a recuperacao automatica de cadastros em redes com matriz definida."
     },
     "sysnet-updater": {
       "component": "sysnet-updater",

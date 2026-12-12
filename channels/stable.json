@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797025214,
-  "published_at": "2026-12-11T21:40:14Z",
-  "expires_at": "2027-01-10T21:40:14Z",
+  "sequence": 1797037447,
+  "published_at": "2026-12-12T01:04:07Z",
+  "expires_at": "2027-01-11T01:04:07Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.81",
-      "tag": "sysnet-backend-v2026.5.81",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.81/sysnet-backend-windows-amd64.zip",
-      "size": 15602774,
-      "sha256": "144bdb34d2c40b4122da4a8799c4726538b4cfa3854afd1e029f7888d0448c07",
+      "version": "2026.5.82",
+      "tag": "sysnet-backend-v2026.5.82",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.82/sysnet-backend-windows-amd64.zip",
+      "size": 15349585,
+      "sha256": "fe384fc2975b33f212df26bf4695bb2233bcde434558269be335ffbd2ac66015",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52487168,
+      "unpacked_size": 52494336,
       "rollback_safe": false,
-      "notes": "Corrige a confirmacao de NF-e com item gratuito ou desconto integral, preservando os precos cadastrados."
+      "notes": "Corrige a confirma??o de NF-e com refer?ncias repetidas. Reaproveita produtos pelo hist?rico do fornecedor quando o c?digo do item cont?m apenas o CFOP e indexa essa busca."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

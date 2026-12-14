@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797279100,
-  "published_at": "2026-12-14T20:11:40Z",
-  "expires_at": "2027-01-13T20:11:40Z",
+  "sequence": 1797280003,
+  "published_at": "2026-12-14T20:26:43Z",
+  "expires_at": "2027-01-13T20:26:43Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.89",
-      "tag": "sysnet-backend-v2026.5.89",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.89/sysnet-backend-windows-amd64.zip",
-      "size": 15633964,
-      "sha256": "e84ded3be597d4f8059ead3c8aaf60f75ac22b3a7ae991d3530da39e4cde80e0",
+      "version": "2026.5.90",
+      "tag": "sysnet-backend-v2026.5.90",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.90/sysnet-backend-windows-amd64.zip",
+      "size": 15636090,
+      "sha256": "fb8f19875c14bfc9946bdfb03283920776ab124b6607513e1f9fc7eff14cf181",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52583424,
+      "unpacked_size": 52594688,
       "rollback_safe": false,
-      "notes": "Corrige a associação de produtos na importação de NF-e sem GTIN. A busca ignora códigos provisórios de exibição e reaproveita o histórico do fornecedor quando o código do item é um CFOP."
+      "notes": "Revalida os vínculos de produtos já gravados em rascunhos de NF-e quando o código provisório de um item sem GTIN podia apontar para outro cadastro."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

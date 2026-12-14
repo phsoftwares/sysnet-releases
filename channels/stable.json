@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797224801,
-  "published_at": "2026-12-14T05:06:41Z",
-  "expires_at": "2027-01-13T05:06:41Z",
+  "sequence": 1797260398,
+  "published_at": "2026-12-14T14:59:58Z",
+  "expires_at": "2027-01-13T14:59:58Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.84",
-      "tag": "sysnet-backend-v2026.5.84",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.84/sysnet-backend-windows-amd64.zip",
-      "size": 15690720,
-      "sha256": "ba7a296491b01c26e11576bc05c93f77b300ee2bd2e7ce28e856469bce835d8e",
+      "version": "2026.5.85",
+      "tag": "sysnet-backend-v2026.5.85",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.85/sysnet-backend-windows-amd64.zip",
+      "size": 15628042,
+      "sha256": "475d7eb14a4b8d38309ab3811bc33818a675256c12fbf2678ba8d5e1da2830ca",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52556288,
+      "unpacked_size": 52568064,
       "rollback_safe": false,
-      "notes": "Melhora filas e cadastro da Central Multiloja, a consulta de kits e as permissões do Painel Inteligente."
+      "notes": "Consulta exata por princ?pio ativo e corre??es no filtro de caixa e nas classifica??es do contas a receber."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

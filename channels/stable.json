@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797260398,
-  "published_at": "2026-12-14T14:59:58Z",
-  "expires_at": "2027-01-13T14:59:58Z",
+  "sequence": 1797267354,
+  "published_at": "2026-12-14T16:55:54Z",
+  "expires_at": "2027-01-13T16:55:54Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.85",
-      "tag": "sysnet-backend-v2026.5.85",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.85/sysnet-backend-windows-amd64.zip",
-      "size": 15628042,
-      "sha256": "475d7eb14a4b8d38309ab3811bc33818a675256c12fbf2678ba8d5e1da2830ca",
+      "version": "2026.5.86",
+      "tag": "sysnet-backend-v2026.5.86",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.86/sysnet-backend-windows-amd64.zip",
+      "size": 15630698,
+      "sha256": "c61ec7f0f8402123d073d9849cdf9b8e62885c9f9a2672ec477ee12031f9640c",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52568064,
+      "unpacked_size": 52572160,
       "rollback_safe": false,
-      "notes": "Consulta exata por princ?pio ativo e corre??es no filtro de caixa e nas classifica??es do contas a receber."
+      "notes": "Inclui a data de cadastro na ficha de produtos, aplica o estorno da conferência de estoque e ajusta movimentações manuais do SNGPC e pendências TEF."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

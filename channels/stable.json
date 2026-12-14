@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797267354,
-  "published_at": "2026-12-14T16:55:54Z",
-  "expires_at": "2027-01-13T16:55:54Z",
+  "sequence": 1797268522,
+  "published_at": "2026-12-14T17:15:22Z",
+  "expires_at": "2027-01-13T17:15:22Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.86",
-      "tag": "sysnet-backend-v2026.5.86",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.86/sysnet-backend-windows-amd64.zip",
-      "size": 15630698,
-      "sha256": "c61ec7f0f8402123d073d9849cdf9b8e62885c9f9a2672ec477ee12031f9640c",
+      "version": "2026.5.87",
+      "tag": "sysnet-backend-v2026.5.87",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.87/sysnet-backend-windows-amd64.zip",
+      "size": 15630505,
+      "sha256": "76e2f0379d86c9af2ac2ee014069c509c49b76fae9c6c15f6ab8e425baac4374",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52572160,
+      "unpacked_size": 52572672,
       "rollback_safe": false,
-      "notes": "Inclui a data de cadastro na ficha de produtos, aplica o estorno da conferência de estoque e ajusta movimentações manuais do SNGPC e pendências TEF."
+      "notes": "Permite editar entradas do SNGPC de períodos transmitidos, com registro em auditoria e preservação do arquivo enviado."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

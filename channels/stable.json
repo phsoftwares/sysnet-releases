@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797276793,
-  "published_at": "2026-12-14T19:33:13Z",
-  "expires_at": "2027-01-13T19:33:13Z",
+  "sequence": 1797279100,
+  "published_at": "2026-12-14T20:11:40Z",
+  "expires_at": "2027-01-13T20:11:40Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.88",
-      "tag": "sysnet-backend-v2026.5.88",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.88/sysnet-backend-windows-amd64.zip",
-      "size": 15634926,
-      "sha256": "a04d2c8ab2c6d6d665a6e7a4e14e2e170cfce3da406170a3678fd40d178700f7",
+      "version": "2026.5.89",
+      "tag": "sysnet-backend-v2026.5.89",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.89/sysnet-backend-windows-amd64.zip",
+      "size": 15633964,
+      "sha256": "e84ded3be597d4f8059ead3c8aaf60f75ac22b3a7ae991d3530da39e4cde80e0",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52582400,
+      "unpacked_size": 52583424,
       "rollback_safe": false,
-      "notes": "Ajusta a exclusão de movimentações no SNGPC e estorna o estoque de saídas manuais vinculadas."
+      "notes": "Corrige a associação de produtos na importação de NF-e sem GTIN. A busca ignora códigos provisórios de exibição e reaproveita o histórico do fornecedor quando o código do item é um CFOP."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

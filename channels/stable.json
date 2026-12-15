@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797280003,
-  "published_at": "2026-12-14T20:26:43Z",
-  "expires_at": "2027-01-13T20:26:43Z",
+  "sequence": 1797295823,
+  "published_at": "2026-12-15T00:50:23Z",
+  "expires_at": "2027-01-14T00:50:23Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.90",
-      "tag": "sysnet-backend-v2026.5.90",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.90/sysnet-backend-windows-amd64.zip",
-      "size": 15636090,
-      "sha256": "fb8f19875c14bfc9946bdfb03283920776ab124b6607513e1f9fc7eff14cf181",
+      "version": "2026.5.91",
+      "tag": "sysnet-backend-v2026.5.91",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.91/sysnet-backend-windows-amd64.zip",
+      "size": 25993542,
+      "sha256": "e4bbaa836ade3da003a33085da3a953ed8283f6ee62064e7c81ec85098c0cf7f",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 52594688,
+      "unpacked_size": 65972736,
       "rollback_safe": false,
-      "notes": "Revalida os vínculos de produtos já gravados em rascunhos de NF-e quando o código provisório de um item sem GTIN podia apontar para outro cadastro."
+      "notes": "Ajusta a exclusão de movimentações no SNGPC e estorna o estoque de saídas manuais vinculadas."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

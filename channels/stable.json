@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797363710,
-  "published_at": "2026-12-15T19:41:50Z",
-  "expires_at": "2027-01-14T19:41:50Z",
+  "sequence": 1797372153,
+  "published_at": "2026-12-15T22:02:33Z",
+  "expires_at": "2027-01-14T22:02:33Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.93",
-      "tag": "sysnet-backend-v2026.5.93",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.93/sysnet-backend-windows-amd64.zip",
-      "size": 15752198,
-      "sha256": "26617759c337d9982b2a5f6dcff95a7a7affa92c55c61d3d793fe50b9be737d2",
+      "version": "2026.5.94",
+      "tag": "sysnet-backend-v2026.5.94",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.94/sysnet-backend-windows-amd64.zip",
+      "size": 15773099,
+      "sha256": "1c687767e35b340c01a28bd1e2bb160be1711a32e016684ebe50722229525ac0",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 53091840,
+      "unpacked_size": 53150720,
       "rollback_safe": false,
-      "notes": "Suporte a devolucao de NFC-e e ajustes em recebimentos e SNGPC."
+      "notes": "Suporte a NF-e complementar de entrada e de saida."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

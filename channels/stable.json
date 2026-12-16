@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797403876,
-  "published_at": "2026-12-16T06:51:16Z",
-  "expires_at": "2027-01-15T06:51:16Z",
+  "sequence": 1797429419,
+  "published_at": "2026-12-16T13:56:59Z",
+  "expires_at": "2027-01-15T13:56:59Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.95",
-      "tag": "sysnet-backend-v2026.5.95",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.95/sysnet-backend-windows-amd64.zip",
-      "size": 15779373,
-      "sha256": "ab83258cde5087815b0dcafabb66db233e03a2900e8f5fc2ba0dc2824f266ced",
+      "version": "2026.5.96",
+      "tag": "sysnet-backend-v2026.5.96",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.96/sysnet-backend-windows-amd64.zip",
+      "size": 15779383,
+      "sha256": "90509452f805a4cd90c37877412db819e30dfd69f6996b85173160a819826309",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
       "unpacked_size": 53169664,
       "rollback_safe": false,
-      "notes": "PMC na NF-e e entrada de estoque no recebimento de pedidos."
+      "notes": "Usa Codigo MS na consulta fiscal e corrige o registro ANVISA na NF-e."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

@@ -10,7 +10,7 @@ Baixe a versão estável de cada componente. [Histórico de versões](https://gi
 | Componente | Versão atual | Download |
 | --- | --- | --- |
 | Instalador | 11.29.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-installer-v11.29.0/SysNet-Instalador-v11.29.0.exe) |
-| Gerencial | 2026.5.94 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.94/Sys_Net_Gerencial.zip) |
+| Gerencial | 2026.5.95 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.95/Sys_Net_Gerencial.zip) |
 | PDV | 2026.5.93 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/pdv-v2026.5.93/Sys_Net_NFCe.zip) |
 | Servidor de integrações | 2026.5.83 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/server-v2026.5.83/Sys_Net_Server.zip) |
 | Migrador Firebird → PostgreSQL | 12.13.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/xfarma-migrador-v12.13.0/XFarmaMigradorPostgres-12.13.0.zip) |

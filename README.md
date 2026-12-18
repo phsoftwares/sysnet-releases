@@ -20,6 +20,17 @@ Baixe a versão estável de cada componente. [Histórico de versões](https://gi
 | Updater | 12.13.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.13.0/sysnet-updater-windows-amd64.zip) / [Helper](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.13.0/sysnet-updater-helper.exe) / [Pacote de atendimento](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.13.0/SysNet-Updater-12.13.0-Atendimento.zip) |
 <!-- downloads:fim -->
 
+<!-- downloads-restritos:inicio -->
+### Downloads com acesso restrito
+
+Estes links exigem uma conta do GitHub com acesso ao repositório privado. Para atualização automática, use as versões públicas da tabela acima.
+
+| Componente | Versão | Download | Verificação |
+| --- | --- | --- | --- |
+| Backend | 2026.5.101 | [Baixar](https://github.com/phsoftwares/sysnet-backend/releases/download/sysnet-backend-v2026.5.101/sysnet-backend-windows-amd64.zip) | [SHA-256](https://github.com/phsoftwares/sysnet-backend/releases/download/sysnet-backend-v2026.5.101/sysnet-backend-windows-amd64.zip.sha256) |
+| Instalador | 11.32.0 | [Baixar](https://github.com/phsoftwares/sysnet-backend/releases/download/sysnet-installer-v11.32.0/SysNet-Instalador-v11.32.0.exe) | [SHA-256](https://github.com/phsoftwares/sysnet-backend/releases/download/sysnet-installer-v11.32.0/SysNet-Instalador-v11.32.0.exe.sha256) |
+<!-- downloads-restritos:fim -->
+
 ## Gerencial, PDV e Server
 
 O Gerencial consulta `channels/apps.json`. Publique primeiro uma Release com a tag e o asset indicados, depois atualize `version` e `tag` no manifesto. O Gerencial consulta o manifesto por HTTPS e baixa o ZIP da Release.

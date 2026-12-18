@@ -1,65 +1,65 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797444729,
-  "published_at": "2026-12-16T18:12:09Z",
-  "expires_at": "2027-01-15T18:12:09Z",
+  "sequence": 1797573147,
+  "published_at": "2026-12-18T05:52:27Z",
+  "expires_at": "2027-01-17T05:52:27Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.97",
-      "tag": "sysnet-backend-v2026.5.97",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.97/sysnet-backend-windows-amd64.zip",
-      "size": 15583616,
-      "sha256": "d9fcd2ec649c4c7b1ce85098c6141d58f214f2c3e86512866b4c29a5cbde0fb5",
+      "version": "2026.5.100",
+      "tag": "sysnet-backend-v2026.5.100",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.100/sysnet-backend-windows-amd64.zip",
+      "size": 15614603,
+      "sha256": "a04af9d07e372c120adc444eff2c7042d95ae511094ba27c07ea7a53bfc22cee",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 53171712,
+      "unpacked_size": 53260288,
       "rollback_safe": false,
-      "notes": "Atualiza permissões de pré-venda, cadastro de lotes, expiração de senhas e totais de comissões."
+      "notes": "Atualiza recebimento de transferências, preços, relatórios e backups. O envio ao FTP requer MSS_BACKUP_FTP_PASSWORD_FILE ou MSS_BACKUP_FTP_PASSWORD no ambiente do serviço."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",
-      "version": "2026.5.83",
-      "tag": "sysnet-sync-agent-v2026.5.83",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-agent-v2026.5.83/sysnet-sync-agent-windows-amd64.zip",
-      "size": 4112298,
-      "sha256": "0709aeb1d97da59b9c0d8cbf53a0bb99df1bf0dee78e2de96ea9c665cab2ffc3",
+      "version": "2026.5.100",
+      "tag": "sysnet-sync-agent-v2026.5.100",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-agent-v2026.5.100/sysnet-sync-agent-windows-amd64.zip",
+      "size": 4089173,
+      "sha256": "3ea702853a5c5b5e27f2f4159f60985a307ad6da5294f70794e543c9e97d8e7b",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-sync-agent.exe",
       "unpacked_size": 11223552,
       "rollback_safe": false,
-      "notes": "Preserva o preço inicial de produtos novos e isola as filas de sincronização."
+      "notes": "Atualiza o agente de sincronização para a versão 2026.5.100."
     },
     "sysnet-sync-backend": {
       "component": "sysnet-sync-backend",
-      "version": "2026.5.83",
-      "tag": "sysnet-sync-backend-v2026.5.83",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-backend-v2026.5.83/sysnet-sync-backend-windows-amd64.zip",
-      "size": 4246844,
-      "sha256": "017e25733a83606c2cc80294f163aa6b277dc200b06df00f3ebfe0e32ecef272",
+      "version": "2026.5.100",
+      "tag": "sysnet-sync-backend-v2026.5.100",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-backend-v2026.5.100/sysnet-sync-backend-windows-amd64.zip",
+      "size": 4220244,
+      "sha256": "27c0ee2d9f1fe6e96af3ab3612be38477294b2d7ae538721cebe55d5c3f3ee7c",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-sync-backend.exe",
       "unpacked_size": 11585536,
       "rollback_safe": false,
-      "notes": "Exibe filas por empresa e permite recuperar conflitos de cadastro."
+      "notes": "Atualiza a central de sincronização para a versão 2026.5.100."
     },
     "sysnet-updater": {
       "component": "sysnet-updater",
-      "version": "12.12.0",
-      "tag": "sysnet-updater-v12.12.0",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.12.0/sysnet-updater-windows-amd64.zip",
-      "size": 3303917,
-      "sha256": "835525b25ec0d3503a199cf5e1417c3d8bdc40167767de6b35ea4ec6202e474f",
+      "version": "12.13.0",
+      "tag": "sysnet-updater-v12.13.0",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.13.0/sysnet-updater-windows-amd64.zip",
+      "size": 3285412,
+      "sha256": "18fc803727889f8609cb5334b3e69ad28532f4128d1f3623be742ecb9db96f6d",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-updater.exe",
       "unpacked_size": 7864832,
       "rollback_safe": false,
-      "notes": "Atualiza o SYSNET Updater e o pacote de atendimento."
+      "notes": "Atualiza o serviço do Updater e o pacote de atendimento para Windows."
     }
   }
 }

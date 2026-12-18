@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797573147,
-  "published_at": "2026-12-18T05:52:27Z",
-  "expires_at": "2027-01-17T05:52:27Z",
+  "sequence": 1797626280,
+  "published_at": "2026-12-18T20:38:00Z",
+  "expires_at": "2027-01-17T20:38:00Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.100",
-      "tag": "sysnet-backend-v2026.5.100",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.100/sysnet-backend-windows-amd64.zip",
-      "size": 15614603,
-      "sha256": "a04af9d07e372c120adc444eff2c7042d95ae511094ba27c07ea7a53bfc22cee",
+      "version": "2026.5.105",
+      "tag": "sysnet-backend-v2026.5.105",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.105/sysnet-backend-windows-amd64.zip",
+      "size": 15772495,
+      "sha256": "34f44fd748d1ca40489eebd55b0f0d62fafba79b611e0663414c22a8ef538cba",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 53260288,
+      "unpacked_size": 53352960,
       "rollback_safe": false,
-      "notes": "Atualiza recebimento de transferências, preços, relatórios e backups. O envio ao FTP requer MSS_BACKUP_FTP_PASSWORD_FILE ou MSS_BACKUP_FTP_PASSWORD no ambiente do serviço."
+      "notes": "Consulta o destino FTP no DeviceManager. O backup permanece local e pendente se a consulta falhar. Inclui as correções de estoque, preços por quantidade e políticas promocionais."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

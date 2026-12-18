@@ -27,7 +27,7 @@ Estes links exigem uma conta do GitHub com acesso ao repositório privado. Para 
 
 | Componente | Versão | Download | Verificação |
 | --- | --- | --- | --- |
-| Backend | 2026.5.101 | [Baixar](https://github.com/phsoftwares/sysnet-backend/releases/download/sysnet-backend-v2026.5.101/sysnet-backend-windows-amd64.zip) | [SHA-256](https://github.com/phsoftwares/sysnet-backend/releases/download/sysnet-backend-v2026.5.101/sysnet-backend-windows-amd64.zip.sha256) |
+| Backend | 2026.5.102 | [Baixar](https://github.com/phsoftwares/sysnet-backend/releases/download/sysnet-backend-v2026.5.102/sysnet-backend-windows-amd64.zip) | [SHA-256](https://github.com/phsoftwares/sysnet-backend/releases/download/sysnet-backend-v2026.5.102/sysnet-backend-windows-amd64.zip.sha256) |
 | Instalador | 11.32.0 | [Baixar](https://github.com/phsoftwares/sysnet-backend/releases/download/sysnet-installer-v11.32.0/SysNet-Instalador-v11.32.0.exe) | [SHA-256](https://github.com/phsoftwares/sysnet-backend/releases/download/sysnet-installer-v11.32.0/SysNet-Instalador-v11.32.0.exe.sha256) |
 <!-- downloads-restritos:fim -->
 

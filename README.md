@@ -9,15 +9,15 @@ Baixe a versão estável de cada componente. [Histórico de versões](https://gi
 <!-- downloads:inicio -->
 | Componente | Versão atual | Download |
 | --- | --- | --- |
-| Instalador | 11.33.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-installer-v11.33.0/SysNet-Instalador-v11.33.0.exe) |
-| Gerencial | 2026.5.103 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.103/Sys_Net_Gerencial.zip) |
-| PDV | 2026.5.106 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/pdv-v2026.5.106/Sys_Net_NFCe.zip) |
-| Servidor de integrações | 2026.5.100 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/server-v2026.5.100/Sys_Net_Server.zip) |
+| Instalador | 11.34.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-installer-v11.34.0/SysNet-Instalador-v11.34.0.exe) |
+| Gerencial | 2026.5.107 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.107/Sys_Net_Gerencial.zip) |
+| PDV | 2026.5.107 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/pdv-v2026.5.107/Sys_Net_NFCe.zip) |
+| Servidor de integrações | 2026.5.107 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/server-v2026.5.107/Sys_Net_Server.zip) |
 | Migrador Firebird → PostgreSQL | 12.13.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/xfarma-migrador-v12.13.0/XFarmaMigradorPostgres-12.13.0.zip) |
-| Backend | 2026.5.106 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.106/sysnet-backend-windows-amd64.zip) |
-| Sync Agent | 2026.5.100 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-agent-v2026.5.100/sysnet-sync-agent-windows-amd64.zip) |
-| Sync Backend | 2026.5.100 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-backend-v2026.5.100/sysnet-sync-backend-windows-amd64.zip) |
-| Updater | 12.13.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.13.0/sysnet-updater-windows-amd64.zip) / [Helper](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.13.0/sysnet-updater-helper.exe) / [Pacote de atendimento](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.13.0/SysNet-Updater-12.13.0-Atendimento.zip) |
+| Backend | 2026.5.107 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.107/sysnet-backend-windows-amd64.zip) |
+| Sync Agent | 2026.5.107 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-agent-v2026.5.107/sysnet-sync-agent-windows-amd64.zip) |
+| Sync Backend | 2026.5.107 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-backend-v2026.5.107/sysnet-sync-backend-windows-amd64.zip) |
+| Updater | 12.14.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.14.0/sysnet-updater-windows-amd64.zip) / [Helper](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.14.0/sysnet-updater-helper.exe) / [Pacote de atendimento](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.14.0/SysNet-Updater-12.14.0-Atendimento.zip) |
 <!-- downloads:fim -->
 
 <!-- downloads-restritos:inicio -->

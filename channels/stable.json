@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797790080,
-  "published_at": "2026-12-20T18:08:00Z",
-  "expires_at": "2027-01-19T18:08:00Z",
+  "sequence": 1797866076,
+  "published_at": "2026-12-21T15:14:36Z",
+  "expires_at": "2027-01-20T15:14:36Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.107",
-      "tag": "sysnet-backend-v2026.5.107",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.107/sysnet-backend-windows-amd64.zip",
-      "size": 15679116,
-      "sha256": "38c53e0a1b7d0067d706733bd28f25ddbfca613c60ad554a8edc095b51fecbd3",
+      "version": "2026.5.109",
+      "tag": "sysnet-backend-v2026.5.109",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.109/sysnet-backend-windows-amd64.zip",
+      "size": 15679210,
+      "sha256": "fa44062d11b633d6025ddf601a81cb07d1748996bd7cfead1705d26606f22df2",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54149632,
+      "unpacked_size": 54150144,
       "rollback_safe": false,
-      "notes": "Aguarda a recuperação do PostgreSQL na inicialização do serviço e corrige horários conforme o fuso da loja."
+      "notes": "Consulta de transferências por nome ou CNPJ da loja de destino."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

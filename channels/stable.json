@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797877866,
-  "published_at": "2026-12-21T18:31:06Z",
-  "expires_at": "2027-01-20T18:31:06Z",
+  "sequence": 1797884882,
+  "published_at": "2026-12-21T20:28:02Z",
+  "expires_at": "2027-01-20T20:28:02Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.110",
-      "tag": "sysnet-backend-v2026.5.110",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.110/sysnet-backend-windows-amd64.zip",
-      "size": 15679638,
-      "sha256": "8f51ba8d00daf9f3e2667e79df461ac652b7889e35de3da2776866fe61815b8d",
+      "version": "2026.5.112",
+      "tag": "sysnet-backend-v2026.5.112",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.112/sysnet-backend-windows-amd64.zip",
+      "size": 15680039,
+      "sha256": "31e785d4d15952c083d1ed820561747949d269b8e12f9d957f93255b685b52df",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54154752,
+      "unpacked_size": 54161408,
       "rollback_safe": false,
-      "notes": "Recebimentos de convenios em lote e validacao das contas ativas por tipo de movimento no caixa."
+      "notes": "Filtro de abertura de caixa e dados de promoção para etiquetas de produtos."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

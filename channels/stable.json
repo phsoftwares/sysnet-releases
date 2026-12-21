@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797866076,
-  "published_at": "2026-12-21T15:14:36Z",
-  "expires_at": "2027-01-20T15:14:36Z",
+  "sequence": 1797877866,
+  "published_at": "2026-12-21T18:31:06Z",
+  "expires_at": "2027-01-20T18:31:06Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.109",
-      "tag": "sysnet-backend-v2026.5.109",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.109/sysnet-backend-windows-amd64.zip",
-      "size": 15679210,
-      "sha256": "fa44062d11b633d6025ddf601a81cb07d1748996bd7cfead1705d26606f22df2",
+      "version": "2026.5.110",
+      "tag": "sysnet-backend-v2026.5.110",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.110/sysnet-backend-windows-amd64.zip",
+      "size": 15679638,
+      "sha256": "8f51ba8d00daf9f3e2667e79df461ac652b7889e35de3da2776866fe61815b8d",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54150144,
+      "unpacked_size": 54154752,
       "rollback_safe": false,
-      "notes": "Consulta de transferências por nome ou CNPJ da loja de destino."
+      "notes": "Recebimentos de convenios em lote e validacao das contas ativas por tipo de movimento no caixa."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

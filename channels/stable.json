@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797957759,
-  "published_at": "2026-12-22T16:42:39Z",
-  "expires_at": "2027-01-21T16:42:39Z",
+  "sequence": 1797964260,
+  "published_at": "2026-12-22T18:31:00Z",
+  "expires_at": "2027-01-21T18:31:00Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.115",
-      "tag": "sysnet-backend-v2026.5.115",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.115/sysnet-backend-windows-amd64.zip",
-      "size": 15841112,
-      "sha256": "a10299c6474ba17234f7223abc7150a14f8e54b658e634854bfcac6dae87a162",
+      "version": "2026.5.116",
+      "tag": "sysnet-backend-v2026.5.116",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.116/sysnet-backend-windows-amd64.zip",
+      "size": 15841186,
+      "sha256": "1d3cf18599323f25a3ffe156425a2b14562c273fbb3add08548769eef0c01754",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54239232,
+      "unpacked_size": 54240256,
       "rollback_safe": false,
-      "notes": "Registra o estoque inicial e o município do cliente e recupera os pagamentos da nota autorizada no PDV."
+      "notes": "Informa o usuário que registrou a baixa ou enviou a transferência na consulta de movimentações de estoque."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

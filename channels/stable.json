@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797942606,
-  "published_at": "2026-12-22T12:30:06Z",
-  "expires_at": "2027-01-21T12:30:06Z",
+  "sequence": 1797957759,
+  "published_at": "2026-12-22T16:42:39Z",
+  "expires_at": "2027-01-21T16:42:39Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.114",
-      "tag": "sysnet-backend-v2026.5.114",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.114/sysnet-backend-windows-amd64.zip",
-      "size": 15837103,
-      "sha256": "6edc7930d29fbd7fb4a1cf6f81f52766c6cf6e2d0d484a07754f2c6e1c846501",
+      "version": "2026.5.115",
+      "tag": "sysnet-backend-v2026.5.115",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.115/sysnet-backend-windows-amd64.zip",
+      "size": 15841112,
+      "sha256": "a10299c6474ba17234f7223abc7150a14f8e54b658e634854bfcac6dae87a162",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54215680,
+      "unpacked_size": 54239232,
       "rollback_safe": false,
-      "notes": "Valida vendedor pendente antes do recebimento e identifica o supervisor no cancelamento de vendas."
+      "notes": "Registra o estoque inicial e o município do cliente e recupera os pagamentos da nota autorizada no PDV."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

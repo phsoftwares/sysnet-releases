@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797884882,
-  "published_at": "2026-12-21T20:28:02Z",
-  "expires_at": "2027-01-20T20:28:02Z",
+  "sequence": 1797906605,
+  "published_at": "2026-12-22T02:30:05Z",
+  "expires_at": "2027-01-21T02:30:05Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.112",
-      "tag": "sysnet-backend-v2026.5.112",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.112/sysnet-backend-windows-amd64.zip",
-      "size": 15680039,
-      "sha256": "31e785d4d15952c083d1ed820561747949d269b8e12f9d957f93255b685b52df",
+      "version": "2026.5.113",
+      "tag": "sysnet-backend-v2026.5.113",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.113/sysnet-backend-windows-amd64.zip",
+      "size": 15835934,
+      "sha256": "995ea9d345b1c06925d3471fd16a6f6ab363c1cfe0c26080a87c5124bb4acdd4",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54161408,
+      "unpacked_size": 54209024,
       "rollback_safe": false,
-      "notes": "Filtro de abertura de caixa e dados de promoção para etiquetas de produtos."
+      "notes": "Cancelamento da Farmacia Popular sincronizado entre filiais e melhorias fiscais, de estoque e SNGPC."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

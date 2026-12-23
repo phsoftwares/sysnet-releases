@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798045620,
-  "published_at": "2026-12-23T17:07:00Z",
-  "expires_at": "2027-01-22T17:07:00Z",
+  "sequence": 1798051213,
+  "published_at": "2026-12-23T18:40:13Z",
+  "expires_at": "2027-01-22T18:40:13Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.121",
-      "tag": "sysnet-backend-v2026.5.121",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.121/sysnet-backend-windows-amd64.zip",
-      "size": 15860062,
-      "sha256": "ba01613e696c5f18ea4901d36d2b957355a3de971b99b348d86579076c5d9aa7",
+      "version": "2026.5.122",
+      "tag": "sysnet-backend-v2026.5.122",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.122/sysnet-backend-windows-amd64.zip",
+      "size": 15860201,
+      "sha256": "388abae8bdf8b944bf003c30164f1c2af5c63e6f1aa68b90aa2d29ba69b96e91",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54234624,
+      "unpacked_size": 54236160,
       "rollback_safe": false,
-      "notes": "Prioriza o código de barras exato, reconhece GTIN equivalente na venda e na compra, filtra clientes ativos na consulta do PDV e trata conflitos de códigos na rede."
+      "notes": "Orienta restaurar a descrição original no pré-cadastro da NF-e quando a reserva diverge."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",
@@ -35,17 +35,17 @@
     },
     "sysnet-sync-backend": {
       "component": "sysnet-sync-backend",
-      "version": "2026.5.121",
-      "tag": "sysnet-sync-backend-v2026.5.121",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-backend-v2026.5.121/sysnet-sync-backend-windows-amd64.zip",
-      "size": 4267985,
-      "sha256": "5b23844b2aff81c7c7b2850cc663c0dd3ec3c86f1631479a3ff1a96da0fd2272",
+      "version": "2026.5.122",
+      "tag": "sysnet-sync-backend-v2026.5.122",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-sync-backend-v2026.5.122/sysnet-sync-backend-windows-amd64.zip",
+      "size": 4269403,
+      "sha256": "f38ef98ef3dd6d97b7b3db598c02466fe49825ad3f4d22bf06d735c6ed10cf7c",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-sync-backend.exe",
-      "unpacked_size": 11642368,
+      "unpacked_size": 11644416,
       "rollback_safe": false,
-      "notes": "Concilia os códigos ocupados nas filiais ao reservar produtos na rede."
+      "notes": "Identifica quando apenas a descrição mudou em uma reserva de produto. Mantidas as regras de identidade da rede."
     },
     "sysnet-updater": {
       "component": "sysnet-updater",

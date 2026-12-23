@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797997428,
-  "published_at": "2026-12-23T03:43:48Z",
-  "expires_at": "2027-01-22T03:43:48Z",
+  "sequence": 1798033599,
+  "published_at": "2026-12-23T13:46:39Z",
+  "expires_at": "2027-01-22T13:46:39Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.117",
-      "tag": "sysnet-backend-v2026.5.117",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.117/sysnet-backend-windows-amd64.zip",
-      "size": 15842329,
-      "sha256": "8b50b505da4618c8118a4e8dad303e04fb67e15d30a47a8e7e5f4f1ea5280f07",
+      "version": "2026.5.118",
+      "tag": "sysnet-backend-v2026.5.118",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.118/sysnet-backend-windows-amd64.zip",
+      "size": 15842878,
+      "sha256": "71bd921563c8987feedd402065443c4b5c75605efa7590bec4350610b1aa7f98",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54244352,
+      "unpacked_size": 54202368,
       "rollback_safe": false,
-      "notes": "Corrige a classificação de saídas manuais e a consulta de vendas e recebimentos na conferência de caixa. Otimiza a gravação de orçamentos."
+      "notes": "Atualiza os títulos a pagar ao reparcelar notas de compra e respeita o prefixo & na busca de produtos."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1797964260,
-  "published_at": "2026-12-22T18:31:00Z",
-  "expires_at": "2027-01-21T18:31:00Z",
+  "sequence": 1797997428,
+  "published_at": "2026-12-23T03:43:48Z",
+  "expires_at": "2027-01-22T03:43:48Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.116",
-      "tag": "sysnet-backend-v2026.5.116",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.116/sysnet-backend-windows-amd64.zip",
-      "size": 15841186,
-      "sha256": "1d3cf18599323f25a3ffe156425a2b14562c273fbb3add08548769eef0c01754",
+      "version": "2026.5.117",
+      "tag": "sysnet-backend-v2026.5.117",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.117/sysnet-backend-windows-amd64.zip",
+      "size": 15842329,
+      "sha256": "8b50b505da4618c8118a4e8dad303e04fb67e15d30a47a8e7e5f4f1ea5280f07",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54240256,
+      "unpacked_size": 54244352,
       "rollback_safe": false,
-      "notes": "Informa o usuário que registrou a baixa ou enviou a transferência na consulta de movimentações de estoque."
+      "notes": "Corrige a classificação de saídas manuais e a consulta de vendas e recebimentos na conferência de caixa. Otimiza a gravação de orçamentos."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

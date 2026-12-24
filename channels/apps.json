@@ -3,9 +3,9 @@
   "channel": "apps",
   "components": {
     "gerencial": {
-      "version": "2026.5.120",
-      "tag": "gerencial-v2026.5.120",
-      "sha256": "1bd8cca291631e2de2bb342cea76d44745250d12db53e4fd5099ce78205a0dce"
+      "version": "2026.5.123",
+      "tag": "gerencial-v2026.5.123",
+      "sha256": "6c03c8e9eff76457e854d4c2b6649cced1327e47cb2a7f5933c108f66f53f912"
     },
     "pdv": {
       "version": "2026.5.121",

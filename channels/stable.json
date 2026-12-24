@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798125085,
-  "published_at": "2026-12-24T15:11:25Z",
-  "expires_at": "2027-01-23T15:11:25Z",
+  "sequence": 1798137966,
+  "published_at": "2026-12-24T18:46:06Z",
+  "expires_at": "2027-01-23T18:46:06Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.124",
-      "tag": "sysnet-backend-v2026.5.124",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.124/sysnet-backend-windows-amd64.zip",
-      "size": 15860610,
-      "sha256": "bf0661116f73a0c4c38115d93e01413cb6516f29b3d766b8c2864538d14280cc",
+      "version": "2026.5.126",
+      "tag": "sysnet-backend-v2026.5.126",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.126/sysnet-backend-windows-amd64.zip",
+      "size": 15862558,
+      "sha256": "a91668680010c53ab62fa1c591d95cd0ad9d78e9842ba1f95c880780b9fa644f",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54239232,
+      "unpacked_size": 54244864,
       "rollback_safe": false,
-      "notes": "Exige que a quantidade recebida de cada item corresponda à enviada. Uma contagem divergente mantém a transferência pendente e o estoque intacto."
+      "notes": "Identifica produto, quantidade solicitada e estoque no aviso de saldo insuficiente da transferência. Informa o lote e o saldo após reservas quando aplicável."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

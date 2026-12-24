@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798051213,
-  "published_at": "2026-12-23T18:40:13Z",
-  "expires_at": "2027-01-22T18:40:13Z",
+  "sequence": 1798122741,
+  "published_at": "2026-12-24T14:32:21Z",
+  "expires_at": "2027-01-23T14:32:21Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.122",
-      "tag": "sysnet-backend-v2026.5.122",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.122/sysnet-backend-windows-amd64.zip",
-      "size": 15860201,
-      "sha256": "388abae8bdf8b944bf003c30164f1c2af5c63e6f1aa68b90aa2d29ba69b96e91",
+      "version": "2026.5.123",
+      "tag": "sysnet-backend-v2026.5.123",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.123/sysnet-backend-windows-amd64.zip",
+      "size": 15860674,
+      "sha256": "8ab925249065eb065d2da99b93fbf53d8a0224c3bd8fdfede73e34917e9d282f",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54236160,
+      "unpacked_size": 54239232,
       "rollback_safe": false,
-      "notes": "Orienta restaurar a descrição original no pré-cadastro da NF-e quando a reserva diverge."
+      "notes": "Preserva os códigos de barras principais equivalentes ao vincular itens da NF-e e detalha erros na confirmação da compra."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

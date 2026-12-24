@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798122741,
-  "published_at": "2026-12-24T14:32:21Z",
-  "expires_at": "2027-01-23T14:32:21Z",
+  "sequence": 1798125085,
+  "published_at": "2026-12-24T15:11:25Z",
+  "expires_at": "2027-01-23T15:11:25Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.123",
-      "tag": "sysnet-backend-v2026.5.123",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.123/sysnet-backend-windows-amd64.zip",
-      "size": 15860674,
-      "sha256": "8ab925249065eb065d2da99b93fbf53d8a0224c3bd8fdfede73e34917e9d282f",
+      "version": "2026.5.124",
+      "tag": "sysnet-backend-v2026.5.124",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.124/sysnet-backend-windows-amd64.zip",
+      "size": 15860610,
+      "sha256": "bf0661116f73a0c4c38115d93e01413cb6516f29b3d766b8c2864538d14280cc",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
       "unpacked_size": 54239232,
       "rollback_safe": false,
-      "notes": "Preserva os códigos de barras principais equivalentes ao vincular itens da NF-e e detalha erros na confirmação da compra."
+      "notes": "Exige que a quantidade recebida de cada item corresponda à enviada. Uma contagem divergente mantém a transferência pendente e o estoque intacto."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798431256,
-  "published_at": "2026-12-28T04:14:16Z",
-  "expires_at": "2027-01-27T04:14:16Z",
+  "sequence": 1798464185,
+  "published_at": "2026-12-28T13:23:05Z",
+  "expires_at": "2027-01-27T13:23:05Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.130",
-      "tag": "sysnet-backend-v2026.5.130",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.130/sysnet-backend-windows-amd64.zip",
-      "size": 15949652,
-      "sha256": "8886f684538a9b640dd2b4b6d7951f20b922dbb328b66af99b2a749d66046e09",
+      "version": "2026.5.131",
+      "tag": "sysnet-backend-v2026.5.131",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.131/sysnet-backend-windows-amd64.zip",
+      "size": 15952156,
+      "sha256": "7353b5d64131ba193046d3cada0270ea202023e12037dfa9c7e7f592493325e6",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54496256,
+      "unpacked_size": 54501376,
       "rollback_safe": false,
-      "notes": "Gestão de produtos e pré-vencidos, resumo gerencial, histórico de preços, sincronização e rotação de logs. Atualize o backend antes dos aplicativos."
+      "notes": "Cancelamento de vendas com fechamento fiscal pendente no Multi-Vendas, inclusive na Farmácia Popular, preservando o estado da NFC-e. Atualize antes do PDV."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

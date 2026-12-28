@@ -8,9 +8,9 @@
       "sha256": "7a374d95c952b3dcc09f7128d83edbb2b6fc9052becc68d2f451b93fad58d958"
     },
     "pdv": {
-      "version": "2026.5.134",
-      "tag": "pdv-v2026.5.134",
-      "sha256": "e454d17311868a8035e8f767d39661b048e3dc48a2846a2acf562253a727ff16"
+      "version": "2026.5.135",
+      "tag": "pdv-v2026.5.135",
+      "sha256": "e6ec7d55cdac2ebbb0b417559af4fd4c61a02ef35535fa2d7cca62429c7571e4"
     },
     "server": {
       "version": "2026.5.130",

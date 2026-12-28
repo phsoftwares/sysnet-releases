@@ -9,7 +9,7 @@ Baixe a versão estável de cada componente. [Histórico de versões](https://gi
 <!-- downloads:inicio -->
 | Componente | Versão atual | Download |
 | --- | --- | --- |
-| Instalador | 11.35.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-installer-v11.35.0/SysNet-Instalador-v11.35.0.exe) / [Helper](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-installer-v11.35.0/SysNet-Instalador-v11.35.0.exe.sha256) |
+| Instalador | 11.35.0 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-installer-v11.35.0/SysNet-Instalador-v11.35.0.exe) / [SHA-256](https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-installer-v11.35.0/SysNet-Instalador-v11.35.0.exe.sha256) |
 | Gerencial | 2026.5.130 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/gerencial-v2026.5.130/Sys_Net_Gerencial.zip) |
 | PDV | 2026.5.130 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/pdv-v2026.5.130/Sys_Net_NFCe.zip) |
 | Servidor de integrações | 2026.5.130 | [Baixar](https://github.com/phsoftwares/sysnet-releases/releases/download/server-v2026.5.130/Sys_Net_Server.zip) |

@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798479007,
-  "published_at": "2026-12-28T17:30:07Z",
-  "expires_at": "2027-01-27T17:30:07Z",
+  "sequence": 1798480380,
+  "published_at": "2026-12-28T17:53:00Z",
+  "expires_at": "2027-01-27T17:53:00Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.132",
-      "tag": "sysnet-backend-v2026.5.132",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.132/sysnet-backend-windows-amd64.zip",
-      "size": 15959864,
-      "sha256": "1227bde7418b13d94ea289ae4c0ac9c3286dc0475c1854be8987137a96690127",
+      "version": "2026.5.133",
+      "tag": "sysnet-backend-v2026.5.133",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.133/sysnet-backend-windows-amd64.zip",
+      "size": 15960132,
+      "sha256": "220abaab3dbafeedff301a03bb0ceade3a888e0df8e69af3ea88071d8101bee1",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54529536,
+      "unpacked_size": 54530048,
       "rollback_safe": false,
-      "notes": "Cálculos e auditoria em Gerenciar Produtos, validações de preço por quantidade e atualização do fornecedor principal na confirmação da compra por XML."
+      "notes": "Notas de entrada e Contas a Pagar passam a distinguir compras de séries diferentes, mantendo o bloqueio por chave de acesso repetida."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

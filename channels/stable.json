@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798491516,
-  "published_at": "2026-12-28T20:58:36Z",
-  "expires_at": "2027-01-27T20:58:36Z",
+  "sequence": 1798571691,
+  "published_at": "2026-12-29T19:14:51Z",
+  "expires_at": "2027-01-28T19:14:51Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.134",
-      "tag": "sysnet-backend-v2026.5.134",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.134/sysnet-backend-windows-amd64.zip",
-      "size": 15968328,
-      "sha256": "a39b269bff15ab2b4574c292c986a51fd1b658c141abede8a3c2a25a00fe8386",
+      "version": "2026.5.136",
+      "tag": "sysnet-backend-v2026.5.136",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.136/sysnet-backend-windows-amd64.zip",
+      "size": 15970191,
+      "sha256": "b0af7fa9282a67fa1d3509549e71088281f151004f49e52f214daa1dded09490",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54554112,
+      "unpacked_size": 54568448,
       "rollback_safe": false,
-      "notes": "Devoluções no crediário, escrituração SNGPC e filtros de Vendas e Faltas."
+      "notes": "Inventário SNGPC, relatório de comissões e custo de compra com IPI."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

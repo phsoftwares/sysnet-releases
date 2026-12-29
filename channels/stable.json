@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798571691,
-  "published_at": "2026-12-29T19:14:51Z",
-  "expires_at": "2027-01-28T19:14:51Z",
+  "sequence": 1798574393,
+  "published_at": "2026-12-29T19:59:53Z",
+  "expires_at": "2027-01-28T19:59:53Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.136",
-      "tag": "sysnet-backend-v2026.5.136",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.136/sysnet-backend-windows-amd64.zip",
-      "size": 15970191,
-      "sha256": "b0af7fa9282a67fa1d3509549e71088281f151004f49e52f214daa1dded09490",
+      "version": "2026.5.137",
+      "tag": "sysnet-backend-v2026.5.137",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.137/sysnet-backend-windows-amd64.zip",
+      "size": 15969999,
+      "sha256": "531c8561959e40a2ca838de32c50d3f1ce5711693f3bcd042b6272561acbe883",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
       "unpacked_size": 54568448,
       "rollback_safe": false,
-      "notes": "Inventário SNGPC, relatório de comissões e custo de compra com IPI."
+      "notes": "Vendas e Faltas exige estoque mínimo positivo em Mínimo sem data e ignora mínimos em branco no filtro com período."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

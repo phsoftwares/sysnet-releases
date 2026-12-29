@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798574393,
-  "published_at": "2026-12-29T19:59:53Z",
-  "expires_at": "2027-01-28T19:59:53Z",
+  "sequence": 1798578676,
+  "published_at": "2026-12-29T21:11:16Z",
+  "expires_at": "2027-01-28T21:11:16Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.137",
-      "tag": "sysnet-backend-v2026.5.137",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.137/sysnet-backend-windows-amd64.zip",
-      "size": 15969999,
-      "sha256": "531c8561959e40a2ca838de32c50d3f1ce5711693f3bcd042b6272561acbe883",
+      "version": "2026.5.138",
+      "tag": "sysnet-backend-v2026.5.138",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.138/sysnet-backend-windows-amd64.zip",
+      "size": 15972329,
+      "sha256": "230a4b941a8677dfd4f3a662d33cbe2c736cef180b336ab90fb04c450d876c19",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54568448,
+      "unpacked_size": 54571008,
       "rollback_safe": false,
-      "notes": "Vendas e Faltas exige estoque mínimo positivo em Mínimo sem data e ignora mínimos em branco no filtro com período."
+      "notes": "Ao alterar o subgrupo em massa, o produto passa para o grupo de destino. A prévia mostra o grupo e a auditoria registra a troca."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

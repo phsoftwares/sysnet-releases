@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798597439,
-  "published_at": "2026-12-30T02:23:59Z",
-  "expires_at": "2027-01-29T02:23:59Z",
+  "sequence": 1798601456,
+  "published_at": "2026-12-30T03:30:56Z",
+  "expires_at": "2027-01-29T03:30:56Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
@@ -49,17 +49,17 @@
     },
     "sysnet-updater": {
       "component": "sysnet-updater",
-      "version": "12.15.0",
-      "tag": "sysnet-updater-v12.15.0",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.15.0/sysnet-updater-windows-amd64.zip",
-      "size": 3234847,
-      "sha256": "320a342175a8464ce7687499b0c7d80c7ea34adbc106852db55fe3c72345dc7f",
+      "version": "12.16.0",
+      "tag": "sysnet-updater-v12.16.0",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-updater-v12.16.0/sysnet-updater-windows-amd64.zip",
+      "size": 3244911,
+      "sha256": "b49ddef8f459e48c422ddc68f0b7d7faa068609b5108237972c3eba5a555b35a",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-updater.exe",
-      "unpacked_size": 7864832,
+      "unpacked_size": 7891968,
       "rollback_safe": false,
-      "notes": "Atualizador e auxiliar com pacote de atendimento, guia e manifesto SHA-256."
+      "notes": "Preserva a nova versão do Backend e dos serviços Sync após tentativa de partida e busca correções em cinco minutos em caso de incidente."
     }
   }
 }

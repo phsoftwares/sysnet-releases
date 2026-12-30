@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798578676,
-  "published_at": "2026-12-29T21:11:16Z",
-  "expires_at": "2027-01-28T21:11:16Z",
+  "sequence": 1798597439,
+  "published_at": "2026-12-30T02:23:59Z",
+  "expires_at": "2027-01-29T02:23:59Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.138",
-      "tag": "sysnet-backend-v2026.5.138",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.138/sysnet-backend-windows-amd64.zip",
-      "size": 15972329,
-      "sha256": "230a4b941a8677dfd4f3a662d33cbe2c736cef180b336ab90fb04c450d876c19",
+      "version": "2026.5.140",
+      "tag": "sysnet-backend-v2026.5.140",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.140/sysnet-backend-windows-amd64.zip",
+      "size": 15972700,
+      "sha256": "95ba43d3296b5762ae9b0470f6b97448d09c696f164c0a1e85d88ce486b23aab",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54571008,
+      "unpacked_size": 54576128,
       "rollback_safe": false,
-      "notes": "Ao alterar o subgrupo em massa, o produto passa para o grupo de destino. A prévia mostra o grupo e a auditoria registra a troca."
+      "notes": "Novas vendas recebem um n?mero por empresa, tamb?m exibido no hist?rico do caixa. Vendas anteriores s?o preservadas. Inclui a migration 530. Ap?s a atualiza??o, n?o retorne ao backend anterior."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",

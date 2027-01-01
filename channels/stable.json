@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "sequence": 1798601456,
-  "published_at": "2026-12-30T03:30:56Z",
-  "expires_at": "2027-01-29T03:30:56Z",
+  "sequence": 1798805963,
+  "published_at": "2027-01-01T12:19:23Z",
+  "expires_at": "2027-01-31T12:19:23Z",
   "components": {
     "sysnet-backend": {
       "component": "sysnet-backend",
-      "version": "2026.5.140",
-      "tag": "sysnet-backend-v2026.5.140",
-      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.140/sysnet-backend-windows-amd64.zip",
-      "size": 15972700,
-      "sha256": "95ba43d3296b5762ae9b0470f6b97448d09c696f164c0a1e85d88ce486b23aab",
+      "version": "2026.5.143",
+      "tag": "sysnet-backend-v2026.5.143",
+      "url": "https://github.com/phsoftwares/sysnet-releases/releases/download/sysnet-backend-v2026.5.143/sysnet-backend-windows-amd64.zip",
+      "size": 15972418,
+      "sha256": "7fb04bd18b875cc5d5ab974441555ac9a899872e2db324d6b556167689405e9e",
       "os": "windows",
       "arch": "amd64",
       "executable": "sysnet-backend.exe",
-      "unpacked_size": 54576128,
+      "unpacked_size": 54577152,
       "rollback_safe": false,
-      "notes": "Novas vendas recebem um n?mero por empresa, tamb?m exibido no hist?rico do caixa. Vendas anteriores s?o preservadas. Inclui a migration 530. Ap?s a atualiza??o, n?o retorne ao backend anterior."
+      "notes": "Corrige históricos de pagamento, lançamentos de PIX e totais do caixa. Ajusta a ordem de bloqueios na finalização de vendas."
     },
     "sysnet-sync-agent": {
       "component": "sysnet-sync-agent",
